@@ -1,7 +1,7 @@
 {
   "source": "World Bank Procurement Notices",
   "api": "https://search.worldbank.org/api/v2/procnotices",
-  "fechaExtraccion": "2026-12-13T23:55:16Z",
+  "fechaExtraccion": "2026-12-14T00:06:57Z",
   "filters": {
     "procurement_group_exact": "CS",
     "notice_type_exact": "Request for Expression of Interest",
@@ -17,7 +17,7 @@
       "api_total": 32125,
       "records_downloaded": 32125,
       "pages": 322,
-      "duplicate_records": 15,
+      "duplicate_records": 18,
       "recovery_passes": 1,
       "coverage_complete": true
     },
@@ -41,36 +41,13 @@
     }
   ],
   "historicalFilteredUnique": 34077,
-  "expiredRecords": 32825,
+  "expiredRecords": 32826,
   "recordsWithoutDeadline": 1077,
   "inactiveStatusRecords": 0,
-  "currentConsultingEnEs": 175,
+  "currentConsultingEnEs": 174,
   "coverageComplete": true,
   "validationStatus": "OK",
   "data": [
-    {
-      "notice_id": "OP00485639",
-      "project_id": "P509428",
-      "reference_no": "LEAP-IC-PROC-26-RELAUNCHED",
-      "title": "Environmental Expert (Full Time)",
-      "country": "Lebanon",
-      "project_name": "Lebanon Emergency Assistance Project",
-      "institution": "Council for Development and Reconstruction",
-      "publication_date": "04-Dec-2026",
-      "deadline": "2026-12-14T00:00:00Z",
-      "deadline_date_raw": "2026-12-14T00:00:00Z",
-      "deadline_time_raw": "00:00",
-      "language": "English",
-      "notice_type": "Request for Expression of Interest",
-      "notice_status": "Published",
-      "procurement_group": "CS",
-      "procurement_method_code": "INDV",
-      "procurement_method_name": "Individual Consultant Selection",
-      "notice_text": "<p><strong>REQUEST FOR EXPRESSIONS OF </strong><strong>INTEREST </strong><strong>(C</strong><strong>ONSULTING SERVICES - INDIVID</strong><strong>U</strong><strong>AL SELE</strong><strong>C</strong><strong>TION</strong><strong>)</strong></p><p><strong>Leban</strong><strong>es</strong><strong>e </strong><strong>Republic </strong><strong>Government of Lebanon</strong></p><p><strong>C</strong><strong>ouncil for Development and </strong><strong>Recon</strong><strong>s</strong><strong>truction </strong><strong>(</strong><strong>CDR</strong><strong>) </strong></p><p><strong>Lebanon Emer</strong><strong>g</strong><strong>ency Assi</strong><strong>s</strong><strong>tance Project </strong><strong>(</strong><strong>LEAP) </strong></p><p><strong>Ref: </strong><strong>LEAP-IC-Proc-26-Relaunched</strong></p><p><strong>As</strong><strong>s</strong><strong>ignment Titl</strong><strong>e</strong><strong>: Environmental Expert </strong><strong>(</strong><strong>Full Tim</strong><strong>e)</strong></p><p>&nbsp;</p><p>The Lebanese Republic (hereinafter called ..Borrower..) has applied for financing in the amount of 250 million US Dollars from the International Bank for Reconstruction and Development (IBRD) (the &middot;&#39;Bank&quot;) in the form of a &quot;loan&bull;&middot; (hereinafter called ..loan&#39;&quot;) toward the cost of Lebanon Emergency Assistance Project The Council for Development and Reconstruction (CDR), an implementing agency of the Client, intends to apply a portion of the proceeds of this loan to eligible payments under the contract for consulting services to be procured under this project.</p><p>The consulting services include providing support to the CDR as a <strong>FuJI Time- Environm</strong><strong>e</strong><strong>ntal Expert </strong>under the project</p><p>The full TOR version can be found on CDR website at the following <u>C</u><u>DR </u><u>- </u><u>Pr</u><u>oc</u><u>ur</u><u>e</u><u>m</u><u>e</u><u>nt</u></p><p>The Council for Development and Reconstruction (CDR) is establishing a project management unit to assist The CDR in the implementation of the Lebanon Emergency Assistance Project (LEAP), now invites eligible local experts (&quot;Individual Consultants&quot;), to indicate their interest in providing the required Task. Interested individuals should provide information demonstrating that they have the required qualifications and relevant experience to perform the Tasks by submitting their Expression of Interest (&quot;EOI&quot;) and Curriculum Vitae(&quot;CV&quot;). The shortlisting criteria are:</p><p><strong>Qualifications Requirements:</strong></p><ul><li>A minimum of a Bachelor&#39;s degree in environmental engineering or related field with at least 5 years of relevant experience.</li><li>Must have a knowledge of and experience in application of World Bank&#39;s Environmental and Social Framework (ESF) or other internationally accepted environmental impact assessment standards and Lebanese laws and procedures related to environmental impact assessment</li><li>Must have carrying out environmental and social management under World Bank-financed projects.</li><li>Must have a strong verbal and written communication skills to effectively convey safety information to all levels of the organization.</li><li>Must be Familiarity with OHS and community health and safety.</li><li>Must have Knowledge of national environmental regulations and institutions.</li></ul><p>&nbsp;</p><p><strong>The Environmental Expert </strong><strong>s</strong><strong>hould have the </strong><strong>following s</strong><strong>e</strong><strong>t </strong><strong>of personal skills:</strong></p><ul><li>Ability to analyze complex safety data, identify trends, and develop effective safety programs,</li><li>Ability to develop and deliver specialized environmental training programs.</li><li>Strong problem-solving abilities to address environmental issues and implement corrective actions.</li><li>Meticulous attention to detail to identify potential hazards and ensure compliance with environmental standards.</li><li>Ability to lead environmental initiatives</li><li>Proactive in identifying and addressing environmental concerns before they become critical issues.</li><li>Ability to work collaboratively with project managers, engineers, and other stakeholders.</li></ul><p>(For more information refer to the attached TOR paragraph V)</p><p>It <strong>i</strong><strong>s </strong><strong>pr</strong><strong>e</strong><strong>ferabl</strong><strong>e </strong><strong>to </strong><strong>limit </strong><strong>th</strong><strong>e E</strong><strong>ol to a maximum of 10 pa</strong><strong>g</strong><strong>e</strong><strong>s </strong><strong>includin</strong><strong>g </strong><strong>the </strong><strong>C</strong><strong>V a</strong><strong>s </strong><strong>p</strong><strong>e</strong><strong>r atta</strong><strong>c</strong><strong>hed </strong><strong>C</strong><strong>V format. Pag</strong><strong>es </strong><strong>be</strong><strong>y</strong><strong>ond </strong><strong>10 </strong><strong>will </strong><strong>not </strong><strong>b</strong><strong>e </strong><strong>r</strong><strong>e</strong><strong>vi</strong><strong>e</strong><strong>wed.</strong></p><p>The attention of interested Consultants is drawn to Section <strong>111</strong><strong>, </strong>paragraphs, 3.14, 3.16, and 3.17 of the World Bank&#39; &quot;Procurement Regulations for CPF Borrowers for Good, Works, Non-Consulting services, dated February 2025 (&quot;Procurement Regulations&quot;), setting forth the World Bank&#39;s policy on conflict of interest.</p><p>Shortlisted Consultants will be invited for interview, upon which a Consultant will be selected for negotiation in accordance with the Individual Consultant Selection described in the &quot;World Bank Procurement Regulations for CPF Borrower.</p><p>The Deadline for receiving EOis is on December 14, 2026 at 12:00 PM Beirut local time.</p><p>Expres ions of Interest (EOI) must be delivered to the address below by hand or carrier including one original, one copy and one electronic CD ROM.</p><p>&nbsp;</p><p><strong><em>Addr</em></strong><strong><em>ess</em></strong><strong><em>:</em></strong></p><p><em>Co</em><em>un</em><em>c</em><em>il </em><em>o</em><em>f </em><em>D</em><em>evelo</em><em>pm</em><em>e</em><em>nt an</em><em>d </em><em>R</em><em>eco</em><em>n</em><em>s</em><em>tn</em><em>,</em><em>c</em><em>ti</em><em>o</em><em>n </em><em>(C</em><em>D</em><em>R</em><em>) </em><em>T</em><em>e</em><em>nd</em><em>e</em><em>r</em><em>s </em><em>D</em><em>e</em><em>p</em><em>a</em><em>rtm</em><em>e</em><em>nt</em></p><p><em>C</em><em>i</em><em>ty: </em><em>B</em><em>e</em><em>i</em><em>ru</em><em>t</em></p><p><em>P</em><em>.</em><em>O B</em><em>ox</em><em>: </em><em>I I </em>- <em>3</em><em>1</em><em>7</em><em>0</em></p><p><em>B</em><em>e</em><em>iru</em><em>t </em>- <em>Leba</em><em>n</em><em>o</em><em>n</em></p><p><em>T</em><em>e</em><em>l</em><em>e</em><em>phon</em><em>e: (</em><em>+9</em><em>6</em><em>1</em><em>-0</em><em>1</em><em>-980</em><em>0</em><em>96) </em><em>F</em><em>acs</em><em>imi</em><em>le </em><em>nu</em><em>mbe</em><em>r</em><em>: (</em><em>+</em><em>9</em><em>6</em><em>1</em><em>-</em><em>0</em><em>/-</em><em>98</em><em>/</em><em>255)</em></p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>",
-      "contact_name": "Younes El Hajj",
-      "contact_email": "younesh@cdr.gov.lb",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485639"
-    },
     {
       "notice_id": "OP00486001",
       "project_id": "P180409",
