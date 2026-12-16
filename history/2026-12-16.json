@@ -1,7 +1,7 @@
 {
   "source": "World Bank Procurement Notices",
   "api": "https://search.worldbank.org/api/v2/procnotices",
-  "fechaExtraccion": "2026-12-16T03:48:14Z",
+  "fechaExtraccion": "2026-12-16T03:56:14Z",
   "filters": {
     "procurement_group_exact": "CS",
     "notice_type_exact": "Request for Expression of Interest",
@@ -17,7 +17,7 @@
       "api_total": 32139,
       "records_downloaded": 32139,
       "pages": 322,
-      "duplicate_records": 5,
+      "duplicate_records": 10,
       "recovery_passes": 1,
       "coverage_complete": true
     },
