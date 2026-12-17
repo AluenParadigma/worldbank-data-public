@@ -1,14 +1,14 @@
 {
   "source": "World Bank Procurement Notices",
   "api": "https://search.worldbank.org/api/v2/procnotices",
-  "extracted_at": "2026-12-17T15:13:05Z",
+  "extracted_at": "2026-12-17T15:21:32Z",
   "language_controls": [
     {
       "language_filter": "English",
       "api_total": 32167,
       "records_downloaded": 32167,
       "pages": 322,
-      "duplicate_records": 18,
+      "duplicate_records": 14,
       "recovery_passes": 1,
       "coverage_complete": true
     },
@@ -41,6 +41,6 @@
   "csv_records": 175,
   "coverage_complete": true,
   "validation_status": "OK",
-  "sha256_json": "4c03c74d195cb55727c45c143d5b19e55fe35cfef59a9f4edac361ec87e062d1",
+  "sha256_json": "05cf64d9af36820302bdab8bfb719c68491835487ec01d32a6b0b7b1be8594a2",
   "sha256_csv": "25fa3ef8d330c1ab7c5a139083895817c27b3e3d9d5b74ff7959c59b9f9b6395"
 }
