@@ -1,7 +1,7 @@
 {
   "source": "World Bank Procurement Notices",
   "api": "https://search.worldbank.org/api/v2/procnotices",
-  "fechaExtraccion": "2026-12-18T14:49:41Z",
+  "fechaExtraccion": "2026-12-18T15:08:15Z",
   "filters": {
     "procurement_group_exact": "CS",
     "notice_type_exact": "Request for Expression of Interest",
@@ -17,7 +17,7 @@
       "api_total": 32167,
       "records_downloaded": 32167,
       "pages": 322,
-      "duplicate_records": 20,
+      "duplicate_records": 18,
       "recovery_passes": 1,
       "coverage_complete": true
     },
@@ -41,36 +41,13 @@
     }
   ],
   "historicalFilteredUnique": 34123,
-  "expiredRecords": 32890,
+  "expiredRecords": 32891,
   "recordsWithoutDeadline": 1077,
   "inactiveStatusRecords": 0,
-  "currentConsultingEnEs": 156,
+  "currentConsultingEnEs": 155,
   "coverageComplete": true,
   "validationStatus": "OK",
   "data": [
-    {
-      "notice_id": "OP00477039",
-      "project_id": "P510427",
-      "reference_no": "45A000141/CP/05/2026",
-      "title": "Consultancy services for Assessment of Climate Vulnerability along the Nacala Corridor and Supervision of Civil Works.",
-      "country": "Mozambique",
-      "project_name": "Transport Corridors for Economic Resilience Mozambique SOP 2 Project",
-      "institution": "Ministry of Transport and Logistics",
-      "publication_date": "17-Nov-2026",
-      "deadline": "2026-12-18T15:00:00Z",
-      "deadline_date_raw": "2026-12-18T00:00:00Z",
-      "deadline_time_raw": "15:00",
-      "language": "English",
-      "notice_type": "Request for Expression of Interest",
-      "notice_status": "Published",
-      "procurement_group": "CS",
-      "procurement_method_code": "QCBS",
-      "procurement_method_name": "Quality And Cost-Based Selection",
-      "notice_text": "<p><strong>REQUEST FOR EXPRESSIONS OF INTEREST</strong></p><p><strong>(CONSULTING SERVICES - FIRMS SELECTION)</strong></p><p>&nbsp;</p><p><strong>COUNTRY:<em> </em></strong><em>Republic of Mozambique</em></p><p><strong>NAME OF PROJECT: </strong><em>Transport Corridors for Economic Resilience (TRACER SOP2)</em></p><p><strong>Grant No.:</strong> <em>IDA-E4810</em></p><p><strong>Assignment Title<em>:</em></strong><em> Consultancy Services for Climate Risk and Vulnerability Assessment and Feasibility Study for Resilience Interventions and Monitoring of Construction Improvements on the Nacala Corridor</em></p><p><em>&nbsp;</em><strong>Reference No</strong>. (as per Procurement Plan): <em>45A000141/CP/06/2026</em></p><p>The Government of Mozambique (GOM) has received financing from the World Bank toward the cost of the Transport Corridors for Economic Resilience (TRACER SOP2) and intends to apply part of the proceeds towards the payment for consulting services.</p><p>The consulting services (the &ldquo;Services&rdquo;) shall comprise the climate risk vulnerability assessment, the feasibility study for resilience interventions, and the monitoring of the civil works for rehabilitation, in accordance with the duties and responsibilities of the &ldquo;Engineer&rdquo; as defined under the applicable FIDIC Conditions of Contract. The Consultant shall also take all necessary measures and provide appropriate technical advice to the Project Implementation Unit (PIU) to ensure that the studies and construction contracts are completed in a timely and cost-effective manner, in full compliance with the applicable contract conditions and technical specifications.</p><p>The Consultant shall undertake the required studies and monitor the construction improvements, including reviewing the designs prepared by the Contractor and submitting recommendations to the Client for approval.</p><p>The Consultant shall develop, implement, and document a structured theoretical and on-the-job training program for two (2) graduate engineers selected by the PIU and assigned to the Project.</p><p>During the Defects Liability Period (DLP), the Consultant shall, on behalf of the Client and in accordance with the applicable Conditions of Contract, monitor the performance of the completed works, carry out periodic and final inspections, identify and document any defects or deficiencies, and instruct the Contractor, as applicable under the Contract, to carry out the necessary corrective and remedial measures.</p><p>For the provision of these services, the Consultant shall deploy suitably qualified personnel to undertake the required studies, monitor the construction improvements, and carry out the final inspection through a dedicated team. The Consultant shall also prepare and issue the Final Certificate in accordance with the applicable Conditions of Contract.</p><p>The detailed Terms of Reference (ToR) for the assignment can be obtained from the address provided below.</p><p>The Ministry of Transport and Logistics (MTL) now invites eligible consulting firms (&ldquo;Consultants&rdquo;) to express their interest in providing the Services. Interested Consultants should provide information demonstrating that they have the required qualifications and relevant experience to perform the Services. The shortlisting criteria are:</p><ol><li>Company profile and core business activities, demonstrating at least 15 years of experience in providing civil engineering consulting service;</li><li>General experience of the firm (must be at least 15 years) in the field of design and construction supervision of roads and bridge contracts;</li><li>Description of at least five (5) similar assignments demonstrating experience in Climate Risk and Vulnerability Assessment &amp; Feasibility Study for Resilience Interventions and Monitoring of Construction Improvements or Rehabilitation contracts;</li></ol><p>Key Experts will not be evaluated at the shortlisting stage.</p><p>The shortlist will contain Five (5) to Eight (8) shortlisted firms.</p><p>The attention of interested Consultants is drawn to Section III, paragraphs 3.14, 3.16, and 3.17 of the World Bank&rsquo;s &ldquo;Procurement Regulations for IPF Borrowers&rdquo; Seventh Edition, September 2025 (&ldquo;Procurement Regulations&rdquo;), setting forth the World Bank&rsquo;s policy on conflict of interest.</p><p>Consultants may associate with other firms to enhance their qualifications, but should indicate clearly whether the association is in the form of a joint venture and/or a sub-consultancy. In the case of a joint venture, all the partners in the joint venture shall be jointly and severally liable for the entire contract, if selected</p><p>A Consultant will be selected in accordance with the Quality and Cost Based Selection method set out in the Procurement Regulations and to be specifically set out in the Request for Proposals.</p><p>Further information can be obtained by sending an email to procurement.ucp@mtl.gov.mz during office hours 0900 to 1500 hours.</p><p>Expressions of interest must be delivered in written form to the address below (in person, or by mail or by e-mail)&rdquo; by 18th December 2026.</p><p>&nbsp;</p><p><strong>Minist&eacute;rio dos Transportes e Log&iacute;stica,</strong></p><p>Attention:&nbsp; Portfolio Coordinator</p><p>Avenida dos M&aacute;rtires de Inhaminga, Nr 336 1st Floor</p><p><strong>Email: procurement.ucp@mtl.gov.mz</strong></p><p><strong>Maputo &ndash; Mo&ccedil;ambique</strong></p>",
-      "contact_name": "Jane Mukiri",
-      "contact_email": "jcmukiri00@gmail.com",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477039"
-    },
     {
       "notice_id": "OP00484182",
       "project_id": "P505158",
