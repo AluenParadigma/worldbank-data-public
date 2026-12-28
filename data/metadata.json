@@ -1,7 +1,7 @@
 {
   "source": "World Bank Procurement Notices",
   "api": "https://search.worldbank.org/api/v2/procnotices",
-  "extracted_at": "2026-12-27T15:38:01Z",
+  "extracted_at": "2026-12-28T18:49:09Z",
   "language_controls": [
     {
       "language_filter": "English",
@@ -32,15 +32,15 @@
     }
   ],
   "historical_filtered_unique": 34123,
-  "expired_records": 32966,
+  "expired_records": 32975,
   "records_without_deadline": 1077,
   "inactive_status_records": 0,
-  "current_records": 80,
-  "current_consulting_en_es": 80,
-  "json_records": 80,
-  "csv_records": 80,
+  "current_records": 71,
+  "current_consulting_en_es": 71,
+  "json_records": 71,
+  "csv_records": 71,
   "coverage_complete": true,
   "validation_status": "OK",
-  "sha256_json": "23a6e1225a0c3f78dd02dea97406eb48eb885514e6c357e10f32b38e16ad0771",
-  "sha256_csv": "a0a391a4be0e76d375a14819b4561dd6d072ddfc793770a9b2e316f3b7d491fe"
+  "sha256_json": "d72c7575ffe19479d27bde7e159d6ebdfdedbedec3fbd1bb03211c2163a0ea90",
+  "sha256_csv": "9c1cb078a22edda39161f6a55cab14a26f81400a923c53391d44a74633fd6c86"
 }
